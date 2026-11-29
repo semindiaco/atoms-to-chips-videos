@@ -1,0 +1,573 @@
+{
+  "day": 17,
+  "slug": "day17_epi_soi",
+  "label": "SAND TO WAFER · EP 6",
+  "series": "From Sand to Wafer",
+  "thumb_tag": "SAND TO WAFER · EP 6",
+  "thumb_line1": "EPI & SOI",
+  "thumb_line2": "WAFERS",
+  "yt_title": "Epitaxial and SOI Wafers, Explained | From Sand to Wafer Ep 6",
+  "yt_description": "A polished wafer is not always the end of the story. Some wafers get a fresh, almost flawless skin of crystal grown on top (epitaxy). Others hide a thin layer of glass inside (silicon-on-insulator, or SOI). What these upgrades are, how they are made, and why the chips in your phone, your car and even satellites depend on them. Simple analogies, no heavy maths.\n\nIn this lesson:\n\nNext video: From Sand to Wafer Ep 7, beyond silicon: SiC, GaN and GaAs.\n\nA new video every morning on Atoms to Chips. No prior knowledge needed.\n\n#Epitaxy #SOI #SiliconOnInsulator #SiliconWafer #Semiconductors #ChipMaking #AtomsToChips",
+  "yt_tags": [
+    "epitaxy",
+    "epitaxial wafer",
+    "epi wafer",
+    "SOI wafer",
+    "silicon on insulator",
+    "smart cut",
+    "buried oxide",
+    "RF-SOI",
+    "FD-SOI",
+    "silicon wafer",
+    "semiconductor manufacturing",
+    "how chips are made",
+    "semiconductors explained",
+    "atoms to chips"
+  ],
+  "slides": [
+    {
+      "kind": "title",
+      "head": "Epitaxial and SOI Wafers",
+      "sub": "Upgrading the wafer before the chips",
+      "chapter": "Intro",
+      "say": "Here's a question. When your phone connects to a mobile tower, what stops its radio chip from wasting power? Part of the answer is a layer of glass, hidden inside the wafer. Last time, we saw why wafers are three hundred millimetres wide. Today, we give the wafer an upgrade, before a single chip is built on it. Welcome to episode six of From Sand to Wafer, on Atoms to Chips."
+    },
+    {
+      "kind": "stat",
+      "stat": "20x",
+      "caption": "A typical epi layer is about 20 times thinner than a hair",
+      "chapter": "A thin new skin",
+      "beats": [
+        {
+          "say": "A polished wafer looks perfect. But for many chips, it isn't quite good enough."
+        },
+        {
+          "say": "So factories grow a fresh skin of crystal on top. Often just a few thousandths of a millimetre thick."
+        },
+        {
+          "say": "That's about twenty times thinner than a human hair. Yet the best chips are built right inside it."
+        },
+        {
+          "say": "Why does this matter to you? These upgraded wafers help your phone, laptop and car use less power and fail less often."
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Epitaxy: copying the crystal",
+      "figure": [
+        "out/figs/day17_grow_0.png",
+        "out/figs/day17_grow_1.png",
+        "out/figs/day17_grow_2.png",
+        "out/figs/day17_grow_3.png"
+      ],
+      "caption": "New atoms line up with the crystal below",
+      "chapter": "What is epitaxy?",
+      "beats": [
+        {
+          "say": "Imagine a bricklayer adding to an old wall. Each new brick sits exactly on the pattern of the bricks below.",
+          "step": 0,
+          "point": "sub",
+          "spot": 230
+        },
+        {
+          "say": "Look at the wafer. Its atoms sit in a perfect, repeating grid. That's what a single crystal means.",
+          "point": "sub",
+          "zoom": 1.6,
+          "zoom_on": "sub"
+        },
+        {
+          "say": "Now, above it, comes a hot gas that carries silicon atoms.",
+          "step": 1,
+          "zoom": 1,
+          "point": "gas",
+          "spot": 230,
+          "flow": [
+            "gtop",
+            "gas",
+            "land"
+          ]
+        },
+        {
+          "say": "When they touch the hot surface, the gas breaks apart, and the silicon atoms stay behind.",
+          "point": "land",
+          "flow": [
+            "gtop",
+            "gas",
+            "land"
+          ]
+        },
+        {
+          "say": "Watch the first atoms land. Each one settles into a spot that continues the grid below. Just like the bricks.",
+          "step": 2,
+          "point": "first",
+          "circle": "first",
+          "r": 80
+        },
+        {
+          "say": "Row after row, a new layer grows. Same pattern, same direction, as if it was always part of the crystal.",
+          "step": 3,
+          "point": "epi",
+          "spot": 230,
+          "define": {
+            "term": "Epitaxy",
+            "meaning": "growing new crystal that copies the crystal below"
+          }
+        },
+        {
+          "say": "The word comes from Greek. Epi means on top, and taxis means arrangement. An arrangement on top.",
+          "point": "epi",
+          "zoom": 1.5,
+          "zoom_on": "epi"
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "How it's done",
+      "figure": [
+        "out/figs/day17_reactor_0.png",
+        "out/figs/day17_reactor_1.png",
+        "out/figs/day17_reactor_2.png"
+      ],
+      "caption": "A simplified textbook sketch",
+      "chapter": "The epi reactor",
+      "beats": [
+        {
+          "say": "This happens inside a sealed chamber. The wafer lies flat on a holder.",
+          "step": 0,
+          "point": "wafer",
+          "spot": 200,
+          "zoom": 1
+        },
+        {
+          "say": "Strong lamps heat it to about eleven hundred degrees Celsius. Hot enough to make iron glow orange.",
+          "step": 1,
+          "point": "heat",
+          "spot": 230
+        },
+        {
+          "say": "Then a gas containing silicon flows in, mixed with hydrogen. It drifts across the hot wafer.",
+          "step": 2,
+          "point": "over",
+          "flow": [
+            "gin",
+            "gin2",
+            "over",
+            "gout",
+            "gout2"
+          ],
+          "define": {
+            "term": "Hydrogen",
+            "meaning": "the lightest gas, used here to carry and clean"
+          }
+        },
+        {
+          "say": "Silicon is left on the surface, one atomic layer at a time. The used gas flows out the other side.",
+          "point": "wafer",
+          "zoom": 1.6,
+          "zoom_on": "wafer",
+          "flow": [
+            "gin",
+            "gin2",
+            "over",
+            "gout",
+            "gout2"
+          ]
+        },
+        {
+          "say": "It's a bit like frost slowly forming on a window, crystal by crystal. But here the surface is hot, and the layer grows very slowly and neatly.",
+          "zoom": 1,
+          "point": "ch",
+          "spot": 260
+        }
+      ]
+    },
+    {
+      "kind": "split",
+      "head": "Why grow a new layer?",
+      "points": [
+        "Fewer tiny flaws",
+        "Exact doping",
+        "Chips built in it"
+      ],
+      "figure": [
+        "out/figs/day17_why_0.png",
+        "out/figs/day17_why_1.png",
+        "out/figs/day17_why_2.png"
+      ],
+      "chapter": "Why epitaxy?",
+      "beats": [
+        {
+          "say": "Why go to all this trouble? Think of a wooden table. You don't eat off the rough wood. You add a smooth, fresh tabletop.",
+          "step": 0,
+          "show": 0,
+          "point": "flaws",
+          "spot": 230
+        },
+        {
+          "say": "An ordinary wafer has a few tiny flaws inside. Stray oxygen, and little gaps in the crystal. Shown here in red.",
+          "show": 1,
+          "point": "flaws",
+          "zoom": 1.5,
+          "zoom_on": "flaws"
+        },
+        {
+          "say": "The new layer grows slowly, from very pure gas. So it's almost flawless. And the transistors are built right there, in the top layer.",
+          "step": 1,
+          "show": 2,
+          "zoom": 1,
+          "point": "clean",
+          "spot": 230
+        },
+        {
+          "say": "There's a second win. Remember doping, the pinch of salt in the soup? Here, the salt is added to the gas while the layer grows.",
+          "step": 2,
+          "show": 3,
+          "point": "dope",
+          "spot": 220
+        },
+        {
+          "say": "So engineers can set exactly how much salt goes into each layer. Power chips, camera sensors and many processors rely on this.",
+          "point": "dope",
+          "circle": "dope",
+          "r": 120
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "question": "What does an epi layer copy?",
+      "options": [
+        "The shape of the chip",
+        "The crystal pattern below",
+        "The colour of the wafer"
+      ],
+      "answer": 1,
+      "chapter": "Quick check 1",
+      "beats": [
+        {
+          "say": "Quick check. What does a new epitaxial layer copy? The shape of the chip, the crystal pattern below, or the colour of the wafer? Pause and think."
+        },
+        {
+          "say": "Three, two, one."
+        },
+        {
+          "say": "The crystal pattern below. Like new bricks following the old wall, each atom lines up with the atoms underneath.",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "quote": "So far: epitaxy grows a fresh, near-perfect crystal skin on top of the wafer.",
+      "chapter": "So far",
+      "say": "So far: epitaxy grows a fresh skin of crystal that copies the wafer below. It has fewer flaws and exact doping, so better chips can be built in it. Now for the second upgrade. This time, the secret isn't on top of the wafer. It's hidden inside."
+    },
+    {
+      "kind": "figure",
+      "head": "SOI: a silicon sandwich",
+      "figure": [
+        "out/figs/day17_soi_0.png",
+        "out/figs/day17_soi_1.png",
+        "out/figs/day17_soi_2.png",
+        "out/figs/day17_soi_3.png"
+      ],
+      "caption": "Silicon, then glass, then silicon",
+      "chapter": "What is SOI?",
+      "beats": [
+        {
+          "say": "Think of a sandwich. Here's the bottom slice of bread: a thick base of ordinary silicon. It mostly holds things up.",
+          "step": 0,
+          "point": "handle",
+          "spot": 240
+        },
+        {
+          "say": "On top of it, the filling. A thin layer of glass. Chip makers call it the buried oxide, because it's buried inside the wafer.",
+          "step": 1,
+          "point": "box",
+          "spot": 200,
+          "define": {
+            "term": "Oxide",
+            "meaning": "silicon joined with oxygen, a kind of glass"
+          }
+        },
+        {
+          "say": "And on top, the second slice. A very thin layer of pure crystal silicon.",
+          "step": 2,
+          "point": "top",
+          "zoom": 1.7,
+          "zoom_on": "top"
+        },
+        {
+          "say": "This is silicon on insulator, or SOI for short. Glass is an insulator. It doesn't let electricity through.",
+          "point": "box",
+          "define": {
+            "term": "SOI",
+            "meaning": "silicon on insulator: silicon with glass underneath"
+          }
+        },
+        {
+          "say": "The transistors are built only in that thin top layer. Each one now sits on its own little floor of glass.",
+          "step": 3,
+          "zoom": 1,
+          "point": "trans",
+          "spot": 200
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Stopping the leaks",
+      "figure": [
+        "out/figs/day17_leak_0.png",
+        "out/figs/day17_leak_1.png",
+        "out/figs/day17_leak_2.png"
+      ],
+      "caption": "The glass layer keeps electricity where it belongs",
+      "chapter": "Why SOI?",
+      "beats": [
+        {
+          "say": "Why bother with glass? Look at a transistor on an ordinary wafer. It sits on a huge block of silicon.",
+          "step": 0,
+          "point": "bulk",
+          "spot": 220
+        },
+        {
+          "say": "Think of a garden hose lying on soil. If it has tiny holes, water seeps away into the ground.",
+          "step": 1,
+          "point": "leak",
+          "spot": 240,
+          "flow": [
+            "bs",
+            "leak",
+            "ld"
+          ]
+        },
+        {
+          "say": "Here, a little electricity leaks down into the silicon below. That's wasted power, and wasted heat.",
+          "point": "leak",
+          "circle": "leak",
+          "r": 110,
+          "flow": [
+            "bd",
+            "leak",
+            "ld"
+          ]
+        },
+        {
+          "say": "Now the SOI wafer. The glass floor is like laying the hose on a plastic sheet. Nothing can seep down.",
+          "step": 2,
+          "point": "glass",
+          "zoom": 1.6,
+          "zoom_on": "glass"
+        },
+        {
+          "say": "The current stays in its path, from one side of the transistor to the other.",
+          "point": "sg",
+          "flow": [
+            "ss",
+            "sg",
+            "sd"
+          ]
+        },
+        {
+          "say": "Less leaking means less wasted power. The transistor can also switch faster, because it has less extra charge to fill each time.",
+          "zoom": 1,
+          "point": "soi",
+          "spot": 240,
+          "flow": [
+            "ss",
+            "sg",
+            "sd"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Making SOI: tear along the line",
+      "figure": [
+        "out/figs/day17_cut_0.png",
+        "out/figs/day17_cut_1.png",
+        "out/figs/day17_cut_2.png",
+        "out/figs/day17_cut_3.png"
+      ],
+      "caption": "The Smart Cut idea, invented in France in the 1990s",
+      "chapter": "How SOI is made",
+      "beats": [
+        {
+          "say": "So how do you hide glass inside a crystal? The most common way is a clever trick, called Smart Cut. Step one. Heat a wafer with oxygen, so it grows a thin skin of glass.",
+          "step": 0,
+          "point": "s1",
+          "spot": 180
+        },
+        {
+          "say": "Step two. Fire hydrogen into the wafer, so it stops at one exact depth.",
+          "step": 1,
+          "point": "h0",
+          "flow": [
+            "h0",
+            "h1"
+          ]
+        },
+        {
+          "say": "This makes a hidden dotted line, like the perforations on a sheet of stamps.",
+          "point": "s2",
+          "zoom": 1.8,
+          "zoom_on": "s2"
+        },
+        {
+          "say": "Step three. Flip the wafer over, and press it onto a second, plain wafer. The two surfaces stick together.",
+          "step": 2,
+          "zoom": 1,
+          "point": "s3",
+          "spot": 190
+        },
+        {
+          "say": "Step four. Heat it. The hydrogen forms tiny bubbles along the dotted line, and the wafer splits cleanly in two.",
+          "step": 3,
+          "point": "s4",
+          "spot": 180,
+          "circle": "s4",
+          "r": 90
+        },
+        {
+          "say": "A thin skin of silicon stays on top of the glass. After a final polish, you have an SOI wafer. And the leftover piece can be reused.",
+          "point": "reuse",
+          "spot": 170
+        }
+      ]
+    },
+    {
+      "kind": "split",
+      "head": "Where SOI is used",
+      "points": [
+        "Phone radio chips",
+        "Cars and satellites",
+        "Chips that use light"
+      ],
+      "figure": [
+        "out/figs/day17_uses_0.png",
+        "out/figs/day17_uses_1.png",
+        "out/figs/day17_uses_2.png"
+      ],
+      "chapter": "Where SOI is used",
+      "beats": [
+        {
+          "say": "So where are SOI chips? Start with your phone. The switches that connect its antenna to the right radio are very often built on SOI.",
+          "step": 0,
+          "show": 1,
+          "point": "phone",
+          "spot": 220
+        },
+        {
+          "say": "The glass keeps radio signals from leaking into the silicon below, so less of the signal is lost.",
+          "point": "phone",
+          "zoom": 1.5,
+          "zoom_on": "phone"
+        },
+        {
+          "say": "Next, cars and satellites. In space, radiation can flip a bit inside a chip. With less silicon under each transistor, SOI chips are tougher.",
+          "step": 1,
+          "show": 2,
+          "zoom": 1,
+          "point": "car",
+          "spot": 220
+        },
+        {
+          "say": "And chips that carry data with light instead of electricity. Light travels along thin silicon paths, held in by the glass underneath.",
+          "step": 2,
+          "show": 3,
+          "point": "light",
+          "flow": [
+            "l0",
+            "l1"
+          ]
+        },
+        {
+          "say": "Low power, tough, and fast. That's the SOI promise.",
+          "point": "wins",
+          "spot": 220
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "question": "What is hidden inside an SOI wafer?",
+      "options": [
+        "A layer of metal",
+        "A layer of glass",
+        "A layer of air"
+      ],
+      "answer": 1,
+      "chapter": "Quick check 2",
+      "beats": [
+        {
+          "say": "One more. What is hidden inside an SOI wafer? A layer of metal, a layer of glass, or a layer of air? Pause and think."
+        },
+        {
+          "say": "Three, two, one."
+        },
+        {
+          "say": "A layer of glass. It insulates each transistor from the silicon below, like a plastic sheet under a leaky hose.",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "kind": "compare",
+      "head": "Three kinds of wafer",
+      "chapter": "Which wafer?",
+      "left": {
+        "title": "Polished & epi",
+        "points": [
+          "Polished: cheapest",
+          "Epi: fresh, clean skin",
+          "Most chips use these"
+        ]
+      },
+      "right": {
+        "title": "SOI",
+        "points": [
+          "Glass layer inside",
+          "Less leaking power",
+          "Costs more to make"
+        ]
+      },
+      "beats": [
+        {
+          "say": "So which wafer does a chip get? Think of shoes. Everyday shoes, good running shoes, and special hiking boots."
+        },
+        {
+          "say": "A plain polished wafer is the cheapest. An epi wafer adds a clean, fresh skin. Most of the world's chips are made on one of these two."
+        },
+        {
+          "say": "SOI is the hiking boot. It costs more, because it takes two wafers and extra steps to make.",
+          "right": true
+        },
+        {
+          "say": "So chip designers pick SOI when saving power, radio quality or toughness is worth the price."
+        }
+      ]
+    },
+    {
+      "kind": "points",
+      "head": "Today's recap",
+      "chapter": "Recap",
+      "points": [
+        "Epi: a copied crystal skin",
+        "SOI: glass inside",
+        "Smart Cut splits wafers"
+      ],
+      "say": "Let's recap. One: epitaxy grows a fresh layer of crystal that copies the pattern below, like bricks on a wall. It has fewer flaws and exact doping. Two: an SOI wafer is a sandwich, with a thin layer of glass under the top silicon. It stops power leaking away, like a plastic sheet under a hose. Three: SOI is often made with Smart Cut. Hydrogen draws a hidden dotted line, and heat splits the wafer along it."
+    },
+    {
+      "kind": "outro",
+      "head": "Tomorrow · From Sand to Wafer",
+      "sub": "Ep 7: Beyond silicon: SiC, GaN and GaAs",
+      "chapter": "Coming up",
+      "say": "Silicon isn't the only crystal in town. Your fast charger, an electric car and your phone's radio may use other materials. Tomorrow, in episode seven, we go beyond silicon, to silicon carbide, gallium nitride and gallium arsenide. If this helped, subscribe and share it with a friend. See you tomorrow, on Atoms to Chips."
+    }
+  ]
+}

@@ -30,7 +30,7 @@ Status key: [ ] planned · [x] posted
 14. [x] Growing a single crystal: the Czochralski process
 15. [x] Slicing, lapping and polishing wafers
 16. [x] Wafer sizes: why 300 mm matters
-17. [ ] Epitaxial and SOI wafers
+17. [x] Epitaxial and SOI wafers
 18. [ ] Beyond silicon: SiC, GaN and GaAs
 
 ## Standalone — Day 19
