@@ -1,0 +1,32 @@
+[
+ {
+  "id": "hook",
+  "text": "Be honest. Would you look back?",
+  "say": "Be honest. Would you look back?"
+ },
+ {
+  "id": "myth",
+  "text": "In a Greek myth, Orpheus leads his love out of the underworld. One rule: don't look back.",
+  "say": "In a Greek myth, Orpheus leads his love out of the underworld. One rule: don't look back."
+ },
+ {
+  "id": "turn",
+  "text": "Right at the exit, he turns, just to check she's there. And she's gone.",
+  "say": "Right at the exit, he turns, just to check she's there. And, she's gone."
+ },
+ {
+  "id": "us",
+  "text": "We blame him. But we all look back. Old photos, old songs, the house you grew up in.",
+  "say": "We blame him. But we all look back. Old photos, old songs, the house you grew up in."
+ },
+ {
+  "id": "love",
+  "text": "Looking back isn't weakness. It means you loved something enough for one last look.",
+  "say": "Looking back isn't weakness. It means you loved something enough, for one last look."
+ },
+ {
+  "id": "end",
+  "text": "So keep walking, and look back sometimes. Follow Thought Snacks for your daily bite of wisdom.",
+  "say": "So, keep walking, and look back sometimes. Follow Thought Snacks, for your daily bite of wisdom."
+ }
+]
