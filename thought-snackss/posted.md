@@ -7,3 +7,4 @@
 | 3 | 2026-11-27 13:00 | 03_solomons_paradox.mp4 — Solomon's paradox: wise for others, lost for ourselves | https://substack.com/home/post/p-183968094 |
 | 4 | 2026-11-28 13:00 | 04_no_feeling_final.mp4 — no feeling is final: small daily anchors | https://yearlyblues.substack.com/p/dostoevsky-was-right |
 | 5 | 2026-11-30 13:00 | 05_orpheus_look_back.mp4 (Metricool 447184237) — would you look back? Looking back is love (Orpheus) | https://alaikaalam.substack.com/p/why-blame-orpheus-when-youd-look |
+| 6 | 2026-11-30 (extra, ~10 min after making) | 06_ask_why.mp4 — keep asking why: curious women once called wicked | https://thecrimsonwallpaper.substack.com/p/to-be-woman-is-to-be-satan-a-study |
