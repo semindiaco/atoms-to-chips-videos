@@ -31,7 +31,7 @@ Status key: [ ] planned · [x] posted
 15. [x] Slicing, lapping and polishing wafers
 16. [x] Wafer sizes: why 300 mm matters
 17. [x] Epitaxial and SOI wafers
-18. [ ] Beyond silicon: SiC, GaN and GaAs
+18. [x] Beyond silicon: SiC, GaN and GaAs
 
 ## Standalone — Day 19
 19. [ ] What is a fab? A tour of a chip factory (concept)

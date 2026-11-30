@@ -1,0 +1,639 @@
+{
+  "day": 18,
+  "slug": "day18_beyond_silicon",
+  "label": "SAND TO WAFER · EP 7",
+  "series": "From Sand to Wafer",
+  "thumb_tag": "SAND TO WAFER · EP 7",
+  "thumb_line1": "BEYOND",
+  "thumb_line2": "SILICON",
+  "yt_title": "Beyond Silicon: SiC, GaN and GaAs | From Sand to Wafer Ep 7",
+  "yt_description": "Silicon runs most of the world's chips, but not all of them. Silicon carbide drives electric cars, gallium nitride shrinks phone chargers and lights up LEDs, and gallium arsenide powers phone radios and lasers. What makes these crystals special, how they are made, and why they cost more, explained with simple analogies and no heavy maths.\n\nIn this lesson:\n\nNext video: What is a fab? A tour of a chip factory.\n\nA new video every morning on Atoms to Chips. No prior knowledge needed.\n\n#SiliconCarbide #GaN #GalliumArsenide #WideBandgap #Semiconductors #ChipMaking #AtomsToChips",
+  "yt_tags": [
+    "silicon carbide",
+    "SiC",
+    "gallium nitride",
+    "GaN",
+    "gallium arsenide",
+    "GaAs",
+    "wide bandgap semiconductors",
+    "compound semiconductors",
+    "GaN charger",
+    "SiC electric car",
+    "power electronics",
+    "semiconductor materials",
+    "semiconductors explained",
+    "atoms to chips"
+  ],
+  "slides": [
+    {
+      "kind": "title",
+      "head": "Beyond Silicon",
+      "sub": "SiC, GaN and GaAs",
+      "chapter": "Intro",
+      "say": "Have you noticed that phone chargers have become tiny? A few years ago, a fast charger was a big, warm brick. Today, one can fit in your palm. The secret isn't better silicon. It's a different crystal. Welcome to episode seven of From Sand to Wafer, on Atoms to Chips."
+    },
+    {
+      "kind": "stat",
+      "stat": "3x",
+      "caption": "Silicon carbide and gallium nitride have a gap about three times wider than silicon's",
+      "chapter": "Not just silicon",
+      "beats": [
+        {
+          "say": "For six episodes, we followed silicon. From sand, to crystal, to a polished wafer."
+        },
+        {
+          "say": "Silicon is brilliant. It's cheap, it's everywhere, and it runs almost all of the world's chips."
+        },
+        {
+          "say": "But for some jobs, other crystals do better. Two of them have an energy gap about three times wider than silicon's."
+        },
+        {
+          "say": "Why does this matter to you? These materials are in electric cars, fast chargers, phone radios and the lights in your home."
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Crystals made of two elements",
+      "figure": [
+        "out/figs/day18_lattice_0.png",
+        "out/figs/day18_lattice_1.png",
+        "out/figs/day18_lattice_2.png",
+        "out/figs/day18_lattice_3.png"
+      ],
+      "caption": "Compound semiconductors mix two kinds of atom",
+      "chapter": "Two kinds of atom",
+      "beats": [
+        {
+          "say": "Remember the silicon crystal? Every atom is the same, like a floor of identical white tiles.",
+          "step": 0,
+          "point": "si",
+          "spot": 220
+        },
+        {
+          "say": "Now look at gallium arsenide. Two kinds of atom take turns, like a chessboard.",
+          "step": 1,
+          "point": "gaas",
+          "spot": 220,
+          "define": {
+            "term": "Compound semiconductor",
+            "meaning": "a semiconductor made from two or more elements"
+          }
+        },
+        {
+          "say": "Gallium brings three outer electrons. Arsenic brings five.",
+          "step": 2,
+          "point": "pair",
+          "zoom": 1.6,
+          "zoom_on": "pair"
+        },
+        {
+          "say": "Together they average four, just like silicon. So the pair behaves like a semiconductor too.",
+          "point": "gaas",
+          "zoom": 1
+        },
+        {
+          "say": "Silicon carbide works the same way. Silicon and carbon, side by side, in one crystal.",
+          "step": 3,
+          "point": "sic",
+          "spot": 220
+        },
+        {
+          "say": "By changing the atoms, we change how the crystal treats electrons. That's the whole idea of today's video.",
+          "point": "sic",
+          "circle": "sic",
+          "r": 150
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "The size of the jump",
+      "figure": [
+        "out/figs/day18_gap_0.png",
+        "out/figs/day18_gap_1.png",
+        "out/figs/day18_gap_2.png"
+      ],
+      "caption": "A wider gap means a bigger jump for electrons",
+      "chapter": "The bandgap",
+      "beats": [
+        {
+          "say": "Think back to our building with floors. Electrons sit on the ground floor. To carry current, they must jump to the floor above.",
+          "step": 0,
+          "point": "si",
+          "spot": 200
+        },
+        {
+          "say": "The height of that jump is the bandgap. In silicon, it's fairly small.",
+          "point": "si",
+          "flow": [
+            "si_lo",
+            "si_hi"
+          ],
+          "define": {
+            "term": "Bandgap",
+            "meaning": "the energy jump an electron needs to carry current"
+          }
+        },
+        {
+          "say": "Gallium arsenide's jump is a little higher. About a third more.",
+          "step": 1,
+          "point": "gaas",
+          "spot": 200
+        },
+        {
+          "say": "Now look at silicon carbide and gallium nitride. Their jump is about three times higher.",
+          "step": 2,
+          "point": "sic",
+          "spot": 260,
+          "zoom": 1.4,
+          "zoom_on": "sic"
+        },
+        {
+          "say": "Engineers call these wide bandgap materials. A tall step is hard to climb by accident.",
+          "point": "gan",
+          "spot": 260,
+          "define": {
+            "term": "Wide bandgap",
+            "meaning": "a big energy jump, much bigger than silicon's"
+          },
+          "zoom": 1
+        },
+        {
+          "say": "So heat can't easily knock electrons up. These chips keep working when they get hot.",
+          "zoom": 1,
+          "point": "gan",
+          "flow": [
+            "gan_lo",
+            "gan_hi"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "A thinner wall holds more",
+      "figure": [
+        "out/figs/day18_wall_0.png",
+        "out/figs/day18_wall_1.png",
+        "out/figs/day18_wall_2.png"
+      ],
+      "caption": "Same voltage, far thinner layer",
+      "chapter": "Why a wide gap helps",
+      "beats": [
+        {
+          "say": "A wide gap brings a second gift. Imagine a dam holding back a lake. A weak material needs a very thick wall.",
+          "step": 0,
+          "point": "thick",
+          "spot": 240
+        },
+        {
+          "say": "Silicon is like that. To hold back a high voltage, it needs a thick layer, and current must push all the way through it.",
+          "point": "thick",
+          "flow": [
+            "t_top",
+            "t_bot"
+          ],
+          "define": {
+            "term": "Voltage",
+            "meaning": "the push that drives electricity"
+          }
+        },
+        {
+          "say": "Silicon carbide is a stronger wall. For the same voltage, its layer can be about ten times thinner.",
+          "step": 1,
+          "point": "thin",
+          "zoom": 1.7,
+          "zoom_on": "thin"
+        },
+        {
+          "say": "A shorter path means less resistance. So less power is wasted as heat.",
+          "step": 2,
+          "zoom": 1,
+          "point": "thin",
+          "flow": [
+            "s_top",
+            "s_bot"
+          ]
+        },
+        {
+          "say": "And smaller chips can handle the same job. That's why power engineers love these materials.",
+          "point": "volts",
+          "circle": "volts",
+          "r": 110
+        }
+      ]
+    },
+    {
+      "kind": "split",
+      "head": "Silicon carbide at work",
+      "points": [
+        "Electric car inverters",
+        "Fast chargers",
+        "Solar power"
+      ],
+      "figure": [
+        "out/figs/day18_ev_0.png",
+        "out/figs/day18_ev_1.png",
+        "out/figs/day18_ev_2.png"
+      ],
+      "chapter": "Where SiC works",
+      "beats": [
+        {
+          "say": "So where is silicon carbide used? Start with an electric car. The battery stores power, and the motor turns the wheels.",
+          "step": 0,
+          "show": 0,
+          "point": "bat",
+          "spot": 180
+        },
+        {
+          "say": "In between sits the inverter. It's like a translator, turning battery power into the kind the motor needs.",
+          "step": 1,
+          "show": 1,
+          "point": "inv",
+          "spot": 200,
+          "flow": [
+            "b_out",
+            "i_in",
+            "inv",
+            "i_out",
+            "m_in"
+          ],
+          "define": {
+            "term": "Inverter",
+            "meaning": "a box that changes battery power for the motor"
+          }
+        },
+        {
+          "say": "Its switches flick on and off thousands of times a second. Silicon carbide switches waste less energy doing it.",
+          "point": "inv",
+          "zoom": 1.6,
+          "zoom_on": "inv",
+          "flow": [
+            "b_out",
+            "i_in",
+            "inv",
+            "i_out",
+            "m_in"
+          ]
+        },
+        {
+          "say": "Less waste means a little more range from the same battery, and a smaller cooling system.",
+          "zoom": 1,
+          "point": "mot",
+          "spot": 180
+        },
+        {
+          "say": "The same story plays out in fast chargers for cars, and in solar power systems.",
+          "step": 2,
+          "show": 3,
+          "point": "chg",
+          "spot": 180
+        },
+        {
+          "say": "Anywhere big power is switched, silicon carbide earns its place.",
+          "point": "sun",
+          "spot": 180
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Growing silicon carbide",
+      "figure": [
+        "out/figs/day18_pvt_0.png",
+        "out/figs/day18_pvt_1.png",
+        "out/figs/day18_pvt_2.png"
+      ],
+      "caption": "A simplified textbook sketch",
+      "chapter": "How SiC is made",
+      "beats": [
+        {
+          "say": "Making silicon carbide wafers is hard. It's almost as hard as diamond. In fact, it's used in sandpaper.",
+          "step": 0,
+          "point": "pot",
+          "spot": 260
+        },
+        {
+          "say": "And unlike silicon, it doesn't melt into a liquid you can pull a crystal from. Heat it enough, and it turns straight into vapour.",
+          "point": "powder",
+          "spot": 220
+        },
+        {
+          "say": "So makers put silicon carbide powder in a sealed pot, and heat it to over two thousand degrees Celsius.",
+          "step": 1,
+          "point": "heat",
+          "spot": 180
+        },
+        {
+          "say": "The vapour rises, like steam rising from a pan. It lands on a small seed crystal at the top.",
+          "point": "v1",
+          "flow": [
+            "v0",
+            "v1",
+            "v2",
+            "seed"
+          ]
+        },
+        {
+          "say": "There it slowly builds a new crystal, layer by layer. Growing one crystal can take many days.",
+          "step": 2,
+          "point": "crystal",
+          "zoom": 1.6,
+          "zoom_on": "crystal",
+          "flow": [
+            "v0",
+            "v1",
+            "v2",
+            "crystal"
+          ]
+        },
+        {
+          "say": "Then it's sliced and polished, like silicon. But that's slow too, because it's so hard. That's one reason these wafers cost much more.",
+          "zoom": 1,
+          "point": "crystal",
+          "circle": "crystal",
+          "r": 120
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "question": "Why can silicon carbide handle high voltage?",
+      "options": [
+        "It is softer",
+        "Its bandgap is wider",
+        "It is shinier"
+      ],
+      "answer": 1,
+      "chapter": "Quick check 1",
+      "beats": [
+        {
+          "say": "Quick check. Why can silicon carbide handle high voltages? Because it's softer, because its bandgap is wider, or because it's shinier? Pause and think."
+        },
+        {
+          "say": "Three, two, one."
+        },
+        {
+          "say": "Its bandgap is wider. Like a stronger dam wall, a thin layer can hold back a big push.",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "quote": "So far: wider gaps make tougher chips that waste less power.",
+      "chapter": "So far",
+      "say": "So far: some crystals mix two kinds of atom. Silicon carbide has a wide bandgap, so a thin layer holds a high voltage and wastes less power. That makes it great for electric cars. Next, meet its cousin, the material inside your tiny charger."
+    },
+    {
+      "kind": "figure",
+      "head": "Gallium nitride, on silicon",
+      "figure": [
+        "out/figs/day18_gan_0.png",
+        "out/figs/day18_gan_1.png",
+        "out/figs/day18_gan_2.png",
+        "out/figs/day18_gan_3.png"
+      ],
+      "caption": "A thin GaN layer grown on an ordinary wafer",
+      "chapter": "Gallium nitride",
+      "beats": [
+        {
+          "say": "Big crystals of gallium nitride are very hard and expensive to grow. So engineers use a clever shortcut.",
+          "step": 0,
+          "point": "base",
+          "spot": 240
+        },
+        {
+          "say": "They start with an ordinary silicon wafer. Cheap, large and familiar.",
+          "point": "base",
+          "spot": 240
+        },
+        {
+          "say": "Then they grow in-between layers, like a ramp that eases one crystal into the other. Remember epitaxy, from last episode? This is it.",
+          "step": 1,
+          "point": "buf",
+          "zoom": 1.6,
+          "zoom_on": "buf"
+        },
+        {
+          "say": "On top grows a thin layer of gallium nitride. Thinner than a hair, but it does all the work.",
+          "step": 2,
+          "zoom": 1,
+          "point": "gan",
+          "spot": 220
+        },
+        {
+          "say": "The transistor is built on that layer. Just under the surface, electrons race along a very thin sheet.",
+          "step": 3,
+          "point": "sheet",
+          "flow": [
+            "src",
+            "sheet",
+            "drn"
+          ]
+        },
+        {
+          "say": "They meet very little resistance. So these switches can flick on and off extremely fast, wasting little energy.",
+          "point": "sheet",
+          "zoom": 1.7,
+          "zoom_on": "sheet",
+          "flow": [
+            "src",
+            "sheet",
+            "drn"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "split",
+      "head": "Gallium nitride at work",
+      "points": [
+        "Tiny fast chargers",
+        "Blue and white LEDs",
+        "5G towers and radar"
+      ],
+      "figure": [
+        "out/figs/day18_ganuse_0.png",
+        "out/figs/day18_ganuse_1.png",
+        "out/figs/day18_ganuse_2.png"
+      ],
+      "chapter": "Where GaN works",
+      "beats": [
+        {
+          "say": "Back to your charger. Fast switches let designers use much smaller parts inside. Less heat, too. So the brick shrinks to a cube.",
+          "step": 0,
+          "show": 1,
+          "point": "chg",
+          "spot": 220
+        },
+        {
+          "say": "Gallium nitride is also a superstar of light. It made the first bright blue LEDs possible.",
+          "step": 1,
+          "show": 2,
+          "point": "led",
+          "spot": 200,
+          "define": {
+            "term": "LED",
+            "meaning": "a tiny chip that glows when current flows"
+          }
+        },
+        {
+          "say": "Add a yellow coating to a blue LED, and you get white light. That's the LED bulb in your home. Its inventors won a Nobel Prize in twenty fourteen.",
+          "point": "led",
+          "circle": "led",
+          "r": 120
+        },
+        {
+          "say": "And in mobile phone towers and radar, gallium nitride chips send out strong radio signals without overheating.",
+          "step": 2,
+          "show": 3,
+          "point": "tower",
+          "spot": 200
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "head": "Gallium arsenide: speed and light",
+      "figure": [
+        "out/figs/day18_gaas_0.png",
+        "out/figs/day18_gaas_1.png",
+        "out/figs/day18_gaas_2.png"
+      ],
+      "caption": "Fast electrons, and a crystal that glows",
+      "chapter": "Gallium arsenide",
+      "beats": [
+        {
+          "say": "Now the third material, gallium arsenide. In silicon, an electron moves like a person through a crowded street, bumping as it goes.",
+          "step": 0,
+          "point": "si_lane",
+          "flow": [
+            "a0",
+            "a1",
+            "a2",
+            "a3"
+          ]
+        },
+        {
+          "say": "In gallium arsenide, it's more like a clear race track. Electrons move several times more easily.",
+          "step": 1,
+          "point": "gaas_lane",
+          "flow": [
+            "b0",
+            "b1"
+          ]
+        },
+        {
+          "say": "That makes it great for very fast radio signals. The part in your phone that boosts its signal to the tower is often made of it.",
+          "point": "gaas_lane",
+          "zoom": 1.5,
+          "zoom_on": "gaas_lane",
+          "flow": [
+            "b0",
+            "b1"
+          ]
+        },
+        {
+          "say": "It has one more talent. Silicon is very bad at making light. Gallium arsenide is very good at it.",
+          "step": 2,
+          "zoom": 1,
+          "point": "glow",
+          "spot": 200
+        },
+        {
+          "say": "So it's used in infrared LEDs, like in a TV remote, and in the tiny lasers behind face unlock on many phones.",
+          "point": "glow",
+          "circle": "glow",
+          "r": 110
+        },
+        {
+          "say": "It even powers satellites. The best solar cells in space are built from gallium arsenide and its cousins.",
+          "point": "glow",
+          "spot": 240
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "question": "Which material made tiny phone chargers possible?",
+      "options": [
+        "Gallium nitride",
+        "Plain glass",
+        "Copper"
+      ],
+      "answer": 0,
+      "chapter": "Quick check 2",
+      "beats": [
+        {
+          "say": "One more. Which material made tiny phone chargers possible? Gallium nitride, plain glass, or copper? Pause and think."
+        },
+        {
+          "say": "Three, two, one."
+        },
+        {
+          "say": "Gallium nitride. Its fast switches waste little energy, so the charger can be small and cool.",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "kind": "compare",
+      "head": "Silicon vs the specialists",
+      "chapter": "Why silicon still rules",
+      "left": {
+        "title": "Silicon",
+        "points": [
+          "Cheap, huge wafers",
+          "300 mm standard",
+          "Runs most chips"
+        ]
+      },
+      "right": {
+        "title": "SiC, GaN, GaAs",
+        "points": [
+          "Special strengths",
+          "Smaller wafers",
+          "Cost much more"
+        ]
+      },
+      "beats": [
+        {
+          "say": "So why not use these everywhere? Think of a kitchen. Silicon is the everyday steel pan. The others are special tools."
+        },
+        {
+          "say": "Silicon wafers are cheap and huge, three hundred millimetres wide. Billions of transistors on each chip, at low cost."
+        },
+        {
+          "say": "The specialists cost much more, and their wafers are smaller. Gallium arsenide wafers are usually up to one hundred fifty millimetres.",
+          "right": true
+        },
+        {
+          "say": "That's changing. As of late twenty twenty-six, silicon carbide makers are moving from one hundred fifty to two hundred millimetre wafers. And big chipmakers have announced plans to make gallium nitride on three hundred millimetre silicon wafers."
+        },
+        {
+          "say": "So each material wins where its strengths matter most. And silicon keeps the rest."
+        }
+      ]
+    },
+    {
+      "kind": "points",
+      "head": "Today's recap",
+      "chapter": "Recap",
+      "points": [
+        "SiC: power for cars",
+        "GaN: chargers, LEDs, 5G",
+        "GaAs: speed and light"
+      ],
+      "say": "Let's recap. One: silicon carbide has a wide bandgap, like a strong dam wall. It handles high voltage and heat, so it drives electric cars and fast chargers. Two: gallium nitride, usually grown on silicon wafers, switches fast and makes blue light. It's in tiny chargers, LED bulbs and phone towers. Three: gallium arsenide lets electrons race, and it glows. It's in phone radios, lasers and satellite solar cells."
+    },
+    {
+      "kind": "outro",
+      "head": "Tomorrow · Standalone",
+      "sub": "What is a fab? A tour of a chip factory",
+      "chapter": "Coming up",
+      "say": "That completes our journey from sand to wafer. Next, where do the wafers go? Tomorrow, we take a tour of a chip factory, called a fab, and see how it all fits together. If this helped, subscribe and share it with a friend. See you tomorrow, on Atoms to Chips."
+    }
+  ]
+}
