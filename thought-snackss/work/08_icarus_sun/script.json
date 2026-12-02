@@ -1,0 +1,8 @@
+[
+ {"id": "hook", "text": "Was Icarus a fool... or was he in love?", "say": "Was Ickarus a fool? Or was he in love?"},
+ {"id": "myth", "text": "He got wings of wax. His dad warned him: don't fly too close to the sun. He flew higher anyway.", "say": "He got wings of wax. His dad warned him: don't fly too close to the sun. He flew higher anyway."},
+ {"id": "shore", "text": "From the shore, it looks like a warning. Know your limits. Stay low.", "say": "From the shore, it looks like a warning. Know your limits. Stay low."},
+ {"id": "inside", "text": "But up there, he saw the sun up close. Maybe the fall just proves he meant it.", "say": "But up there, he saw the sun up close. Maybe the fall, just proves he meant it."},
+ {"id": "you", "text": "We all have a sun. Like leaving a safe job to open a tiny bakery. Reach with care, but reach.", "say": "We all have a sun. Like leaving a safe job, to open a tiny bakery. Reach with care, but reach."},
+ {"id": "end", "text": "What's your sun? Follow Thought Snacks for your daily bite of wisdom.", "say": "What's your sun? Follow Thought Snacks, for your daily bite of wisdom."}
+]
