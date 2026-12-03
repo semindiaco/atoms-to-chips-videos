@@ -9,3 +9,4 @@ If no unchecked link is left, skip the day and tell the owner.
 - [x] https://betrman.substack.com/p/the-universe-is-a-woman  (sent by owner 2026-12-01 as the next article)
 - [x] https://substack.com/home/post/p-197316764  (Icarus; skipped 2026-11-28 because the page couldn't be fetched; made 2026-12-02)
 - [x] https://thecrimsonwallpaper.substack.com/p/to-be-woman-is-to-be-satan-a-study  (sent by owner 2026-11-30, made and posted same day as an extra reel)
+- [x] https://spiritsandspirituality.substack.com/p/vishnu-sahasranama-calm-in-the-age  (sent by owner 2026-12-03; keep the Hindu / Vishnu reference)
