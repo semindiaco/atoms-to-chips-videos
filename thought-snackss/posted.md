@@ -11,3 +11,4 @@
 | 7 | 2026-12-01 13:00 | 07_be_the_bank.mp4 (Metricool 448854947) — be the bank: feelings are the river, you are the calm bank | https://betrman.substack.com/p/the-universe-is-a-woman |
 | 8 | 2026-12-02 21:55 (on owner's request) | 08_icarus_sun.mp4 (Metricool 451233784) — what's your sun? Icarus flew high out of love, not foolishness | https://muktamohapatra.substack.com/p/maybe-icarus-loved-the-sun-more-than |
 | 9 | 2026-12-03 13:00 | 09_one_name_calm.mp4 (Metricool 452014720) — one name, one breath: chanting Vishnu's names as a still point in the storm | https://spiritsandspirituality.substack.com/p/vishnu-sahasranama-calm-in-the-age |
+| 10 | 2026-12-04 13:00 | 10_let_go_fruit.mp4 — let go of the fruit: aim with your whole heart, then release the result (Bhagavad Gita, karma yoga) | https://cultchron.substack.com/p/bhagvad-gita-in-a-nutshell |
